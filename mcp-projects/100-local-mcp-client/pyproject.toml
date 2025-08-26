@@ -1,0 +1,12 @@
+[project]
+name = "100-local-mcp-client"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "llama-index[tools]>=0.13.3",
+    "llama-index-llms-openai-like>=0.5.0",
+    "mcp>=1.13.1",
+    "llama-index-tools-mcp>=0.4.0",
+]
